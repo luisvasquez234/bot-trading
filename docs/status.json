@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:34:49.606Z",
+  "updatedAt": "2026-12-04T22:00:04.010Z",
   "account": {
     "equity": "100000",
     "cash": "100000"
@@ -9,79 +9,79 @@
   "today": {
     "topLosers": [
       {
+        "symbol": "RETO",
+        "price": 0.408,
+        "percentChange": -96.07
+      },
+      {
+        "symbol": "ZCMD",
+        "price": 0.092,
+        "percentChange": -82.31
+      },
+      {
+        "symbol": "SLDPW",
+        "price": 0.0012,
+        "percentChange": -70
+      },
+      {
+        "symbol": "GGROW",
+        "price": 0.0015,
+        "percentChange": -60.53
+      },
+      {
+        "symbol": "BGLWW",
+        "price": 0.007,
+        "percentChange": -57.58
+      },
+      {
+        "symbol": "INV",
+        "price": 0.1307,
+        "percentChange": -52.47
+      },
+      {
+        "symbol": "BNCWW",
+        "price": 0.0013,
+        "percentChange": -50
+      },
+      {
+        "symbol": "BDMDW",
+        "price": 0.0152,
+        "percentChange": -48.99
+      },
+      {
+        "symbol": "NXAT",
+        "price": 0.439,
+        "percentChange": -48.35
+      },
+      {
+        "symbol": "FUFUW",
+        "price": 0.0498,
+        "percentChange": -47.58
+      },
+      {
+        "symbol": "VEEAW",
+        "price": 0.0322,
+        "percentChange": -47.21
+      },
+      {
         "symbol": "JEM",
-        "price": 7.33,
-        "percentChange": -77.05
+        "price": 1.14,
+        "percentChange": -43.56
       },
       {
-        "symbol": "HPAIW",
-        "price": 0.0075,
-        "percentChange": -46.43
+        "symbol": "AGXI",
+        "price": 21.2,
+        "percentChange": -41.32
       },
       {
-        "symbol": "NPWR.WS",
-        "price": 0.0701,
-        "percentChange": -44.67
+        "symbol": "NTHI",
+        "price": 1.99,
+        "percentChange": -40.95
       },
       {
-        "symbol": "TWG",
-        "price": 2.21,
-        "percentChange": -43.33
-      },
-      {
-        "symbol": "FOFO",
-        "price": 2.2416,
-        "percentChange": -39.58
-      },
-      {
-        "symbol": "EMISR",
-        "price": 0.05,
-        "percentChange": -37.5
-      },
-      {
-        "symbol": "TLYS",
-        "price": 2.65,
-        "percentChange": -35.99
-      },
-      {
-        "symbol": "WSTNU",
-        "price": 20.82,
-        "percentChange": -35.74
-      },
-      {
-        "symbol": "PARAW",
-        "price": 0.0055,
-        "percentChange": -35.29
-      },
-      {
-        "symbol": "BBW",
-        "price": 17.405,
-        "percentChange": -35.25
-      },
-      {
-        "symbol": "BNAI",
-        "price": 10.4968,
-        "percentChange": -35.16
-      },
-      {
-        "symbol": "TGHL",
-        "price": 1.3,
-        "percentChange": -34.67
-      },
-      {
-        "symbol": "NRSNW",
-        "price": 0.0067,
-        "percentChange": -34.31
-      },
-      {
-        "symbol": "EVRLW",
-        "price": 0.0201,
-        "percentChange": -33
-      },
-      {
-        "symbol": "ONFOW",
-        "price": 0.0065,
-        "percentChange": -32.29
+        "symbol": "WTF",
+        "price": 0.8458,
+        "percentChange": -40.85
       }
     ],
     "candidates": [],
