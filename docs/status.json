@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:02:16.331Z",
+  "updatedAt": "2026-12-11T07:08:01.993Z",
   "account": {
     "equity": "100000",
     "cash": "100000"
@@ -9,83 +9,89 @@
   "today": {
     "topLosers": [
       {
-        "symbol": "IVA",
-        "price": 0.5163,
-        "percentChange": -82.62
+        "symbol": "FAMI",
+        "price": 0.275,
+        "percentChange": -87.78
       },
       {
-        "symbol": "JACS.RT",
-        "price": 0.0015,
-        "percentChange": -66.67
+        "symbol": "DSX.WS",
+        "price": 0.0164,
+        "percentChange": -74.29
       },
       {
-        "symbol": "CURR",
-        "price": 0.9118,
-        "percentChange": -62.93
+        "symbol": "VWAVW",
+        "price": 0.009,
+        "percentChange": -66.04
       },
       {
-        "symbol": "YAAS",
-        "price": 1.81,
-        "percentChange": -60.65
+        "symbol": "HCMAW",
+        "price": 0.1,
+        "percentChange": -64.29
       },
       {
-        "symbol": "WFF",
-        "price": 0.075,
-        "percentChange": -60.53
+        "symbol": "XHG",
+        "price": 2.9,
+        "percentChange": -63.38
       },
       {
-        "symbol": "NRSNW",
-        "price": 0.004,
-        "percentChange": -60.4
+        "symbol": "CAPNR",
+        "price": 0.0351,
+        "percentChange": -61
       },
       {
-        "symbol": "TGHL",
-        "price": 0.5207,
-        "percentChange": -58.34
+        "symbol": "NACB",
+        "price": 24,
+        "percentChange": -60
       },
       {
-        "symbol": "AGXI",
-        "price": 32.5,
-        "percentChange": -56.67
+        "symbol": "MEI",
+        "price": 4.33,
+        "percentChange": -57.42
       },
       {
-        "symbol": "IVDAW",
-        "price": 0.005,
-        "percentChange": -54.55
+        "symbol": "ACRV",
+        "price": 0.3901,
+        "percentChange": -55.83
       },
       {
-        "symbol": "FWACW",
-        "price": 0.015,
-        "percentChange": -50
+        "symbol": "HUBC",
+        "price": 0.3271,
+        "percentChange": -51.36
+      },
+      {
+        "symbol": "LOVE",
+        "price": 5.83,
+        "percentChange": -50.26
+      },
+      {
+        "symbol": "RVSNW",
+        "price": 0.0084,
+        "percentChange": -47.17
+      },
+      {
+        "symbol": "GCTS.WS",
+        "price": 0.102,
+        "percentChange": -46.32
+      },
+      {
+        "symbol": "TRAD.RT",
+        "price": 0.1703,
+        "percentChange": -45.06
       },
       {
         "symbol": "ENRD",
-        "price": 0.9042,
-        "percentChange": -45.53
-      },
-      {
-        "symbol": "MOBBW",
-        "price": 0.0712,
-        "percentChange": -44.89
-      },
-      {
-        "symbol": "DUKRW",
         "price": 0.5,
-        "percentChange": -44.44
-      },
-      {
-        "symbol": "DFLIW",
-        "price": 0.005,
-        "percentChange": -41.86
-      },
-      {
-        "symbol": "SWVLW",
-        "price": 0.0035,
-        "percentChange": -41.67
+        "percentChange": -44.7
       }
     ],
-    "candidates": [],
+    "candidates": [
+      {
+        "symbol": "MEI",
+        "price": 4.33,
+        "rsi": 34.76310458320323
+      }
+    ],
     "bought": [],
-    "skippedReason": "Ninguna de las mas caidas de hoy esta suficientemente sobrevendida (RSI)."
+    "skippedReason": null
   }
 }
