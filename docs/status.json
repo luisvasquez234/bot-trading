@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:27:47.937Z",
+  "updatedAt": "2026-12-16T06:58:37.478Z",
   "account": {
     "equity": "100000",
     "cash": "100000"
@@ -9,89 +9,83 @@
   "today": {
     "topLosers": [
       {
-        "symbol": "POLA",
-        "price": 0.2205,
-        "percentChange": -94.13
+        "symbol": "COOT",
+        "price": 0.0269,
+        "percentChange": -80.84
       },
       {
-        "symbol": "ADSEW",
-        "price": 0.0099,
-        "percentChange": -71.88
+        "symbol": "FOFO",
+        "price": 0.7801,
+        "percentChange": -65.48
       },
       {
-        "symbol": "CABA",
-        "price": 0.2684,
-        "percentChange": -70.78
+        "symbol": "CSTE",
+        "price": 0.3682,
+        "percentChange": -62.64
       },
       {
-        "symbol": "GTERW",
-        "price": 0.0162,
-        "percentChange": -59.5
+        "symbol": "PMAX",
+        "price": 0.3136,
+        "percentChange": -60.02
       },
       {
-        "symbol": "ALVOW",
+        "symbol": "DUKRW",
+        "price": 0.1821,
+        "percentChange": -49.42
+      },
+      {
+        "symbol": "GGROW",
+        "price": 0.0013,
+        "percentChange": -45.83
+      },
+      {
+        "symbol": "BETRW",
         "price": 0.0502,
-        "percentChange": -58.13
+        "percentChange": -44.16
       },
       {
-        "symbol": "EDBLW",
-        "price": 0.0082,
-        "percentChange": -57.73
+        "symbol": "HCACU",
+        "price": 7.1,
+        "percentChange": -43.2
       },
       {
-        "symbol": "BSML",
-        "price": 11.1483,
-        "percentChange": -55.75
+        "symbol": "CXAIW",
+        "price": 0.0167,
+        "percentChange": -43
       },
       {
-        "symbol": "EVRL",
-        "price": 0.3757,
-        "percentChange": -53.33
+        "symbol": "QLEP.WS",
+        "price": 0.058,
+        "percentChange": -42
       },
       {
-        "symbol": "LRCU",
-        "price": 6.74,
-        "percentChange": -51.99
+        "symbol": "LVWR",
+        "price": 0.1931,
+        "percentChange": -41.07
       },
       {
-        "symbol": "NIVF",
-        "price": 0.0536,
-        "percentChange": -50.14
+        "symbol": "FIVG",
+        "price": 24.675,
+        "percentChange": -40.93
       },
       {
-        "symbol": "LEGO.WS",
-        "price": 0.14,
-        "percentChange": -50
+        "symbol": "BDRX",
+        "price": 1.87,
+        "percentChange": -40.85
       },
       {
-        "symbol": "NIVFW",
-        "price": 0.0051,
-        "percentChange": -50
+        "symbol": "XPON",
+        "price": 1.46,
+        "percentChange": -40.65
       },
       {
-        "symbol": "COPR.WS",
-        "price": 0.31,
-        "percentChange": -48.33
-      },
-      {
-        "symbol": "SXTC",
-        "price": 0.0523,
-        "percentChange": -46.08
-      },
-      {
-        "symbol": "NXGLW",
-        "price": 0.0042,
-        "percentChange": -44.74
+        "symbol": "PTACW",
+        "price": 0.075,
+        "percentChange": -40.14
       }
     ],
-    "candidates": [
-      {
-        "symbol": "LRCU",
-        "price": 6.74,
-        "rsi": 34.57572110453724
-      }
-    ],
+    "candidates": [],
     "bought": [],
-    "skippedReason": null
+    "skippedReason": "Ninguna de las mas caidas de hoy esta suficientemente sobrevendida (RSI)."
   }
 }
