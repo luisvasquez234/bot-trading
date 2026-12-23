@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:26:10.624Z",
+  "updatedAt": "2026-12-23T19:58:06.086Z",
   "account": {
     "equity": "100000",
     "cash": "100000"
@@ -9,79 +9,79 @@
   "today": {
     "topLosers": [
       {
-        "symbol": "OGGWZ",
-        "price": 0.0056,
-        "percentChange": -72.41
+        "symbol": "NIVF",
+        "price": 0.0103,
+        "percentChange": -99.54
       },
       {
-        "symbol": "OMSW",
-        "price": 0.0612,
-        "percentChange": -72.19
+        "symbol": "FGIWW",
+        "price": 0.0061,
+        "percentChange": -78.89
       },
       {
-        "symbol": "NEXRW",
-        "price": 0.0056,
-        "percentChange": -60.56
+        "symbol": "MNOV",
+        "price": 0.6131,
+        "percentChange": -56.52
       },
       {
-        "symbol": "HCAI",
-        "price": 0.0296,
-        "percentChange": -57.1
+        "symbol": "EMISR",
+        "price": 0.0352,
+        "percentChange": -49.71
       },
       {
-        "symbol": "TROO",
-        "price": 0.3103,
-        "percentChange": -56.39
+        "symbol": "SNOU",
+        "price": 24.1,
+        "percentChange": -47.3
       },
       {
-        "symbol": "SXTP",
-        "price": 0.5457,
-        "percentChange": -55.63
+        "symbol": "KITTW",
+        "price": 0.0042,
+        "percentChange": -46.84
       },
       {
-        "symbol": "SBFMW",
-        "price": 0.0205,
-        "percentChange": -54.34
+        "symbol": "DAICW",
+        "price": 0.0035,
+        "percentChange": -46.15
       },
       {
-        "symbol": "MNYWW",
-        "price": 0.0122,
-        "percentChange": -52.34
+        "symbol": "NSTR.WS",
+        "price": 0.0151,
+        "percentChange": -43.87
       },
       {
-        "symbol": "LVWR",
-        "price": 0.0831,
-        "percentChange": -46.14
+        "symbol": "CRCD",
+        "price": 2.79,
+        "percentChange": -42.36
       },
       {
-        "symbol": "PGYWW",
-        "price": 0.0052,
-        "percentChange": -44.09
+        "symbol": "NRSNW",
+        "price": 0.0045,
+        "percentChange": -42.31
       },
       {
-        "symbol": "NXATW",
-        "price": 0.0028,
-        "percentChange": -44
+        "symbol": "NNOX",
+        "price": 0.1251,
+        "percentChange": -40.43
       },
       {
-        "symbol": "MOBBW",
-        "price": 0.0413,
-        "percentChange": -43.11
+        "symbol": "BNCWZ",
+        "price": 0.06,
+        "percentChange": -39.39
       },
       {
-        "symbol": "HPAIW",
-        "price": 0.0166,
-        "percentChange": -42.56
+        "symbol": "TDTH",
+        "price": 0.0804,
+        "percentChange": -38.91
       },
       {
-        "symbol": "MEDS",
-        "price": 0.5874,
-        "percentChange": -38.43
+        "symbol": "COOTW",
+        "price": 0.0043,
+        "percentChange": -38.57
       },
       {
-        "symbol": "CSTE",
-        "price": 0.0645,
-        "percentChange": -38.28
+        "symbol": "DFDVW",
+        "price": 0.07,
+        "percentChange": -37.44
       }
     ],
     "candidates": [],
