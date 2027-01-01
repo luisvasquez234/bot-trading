@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:55:53.909Z",
+  "updatedAt": "2027-01-01T21:20:17.577Z",
   "account": {
     "equity": "100000",
     "cash": "100000"
@@ -10,13 +10,13 @@
     "topLosers": [
       {
         "symbol": "SLXN",
-        "price": 0.2873,
-        "percentChange": -76.83
+        "price": 0.28,
+        "percentChange": -77.42
       },
       {
         "symbol": "IVDAW",
-        "price": 0.0037,
-        "percentChange": -66.67
+        "price": 0.0036,
+        "percentChange": -67.57
       },
       {
         "symbol": "CGCFW",
@@ -25,13 +25,8 @@
       },
       {
         "symbol": "KIDZW",
-        "price": 0.0025,
-        "percentChange": -58.33
-      },
-      {
-        "symbol": "DAVEW",
         "price": 0.0026,
-        "percentChange": -55.93
+        "percentChange": -56.67
       },
       {
         "symbol": "OIOWW",
@@ -40,8 +35,8 @@
       },
       {
         "symbol": "MNTK",
-        "price": 0.3115,
-        "percentChange": -53.6
+        "price": 0.3173,
+        "percentChange": -52.73
       },
       {
         "symbol": "ZEOWW",
@@ -50,8 +45,13 @@
       },
       {
         "symbol": "UZX",
-        "price": 1.009,
-        "percentChange": -50.54
+        "price": 1.03,
+        "percentChange": -49.51
+      },
+      {
+        "symbol": "DAVEW",
+        "price": 0.003,
+        "percentChange": -49.15
       },
       {
         "symbol": "MNYWW",
@@ -65,8 +65,8 @@
       },
       {
         "symbol": "NVX",
-        "price": 0.8517,
-        "percentChange": -45.05
+        "price": 0.85,
+        "percentChange": -45.16
       },
       {
         "symbol": "MTEKW",
@@ -79,9 +79,9 @@
         "percentChange": -44.35
       },
       {
-        "symbol": "MOBXW",
-        "price": 0.0292,
-        "percentChange": -41.6
+        "symbol": "ALVOW",
+        "price": 0.0452,
+        "percentChange": -43.57
       }
     ],
     "candidates": [],
